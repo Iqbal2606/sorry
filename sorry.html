@@ -1,0 +1,362 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I'm Sorry, Malkin ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #ffe0e8, #f8b8c9, #6b292d);
+    color: #54252b;
+    overflow-x: hidden;
+}
+
+/* Animated background */
+.background {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.flower {
+    position: absolute;
+    bottom: -60px;
+    animation: floatUp linear infinite;
+    opacity: 0.8;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    20% { opacity: 0.8; }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Main card */
+.container {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+    max-width: 750px;
+    margin: 65px auto;
+    padding: 40px 25px;
+    text-align: center;
+    background: rgba(255, 245, 239, 0.93);
+    border: 3px solid #a94e55;
+    border-radius: 28px;
+    box-shadow: 0 15px 50px rgba(55, 12, 20, 0.35);
+}
+
+.tulip {
+    font-size: 65px;
+    animation: swing 3s ease-in-out infinite;
+}
+
+@keyframes swing {
+    0%, 100% { transform: rotate(-8deg); }
+    50% { transform: rotate(8deg); }
+}
+
+h1 {
+    font-size: clamp(32px, 7vw, 48px);
+    color: #9e344b;
+    margin: 15px 0;
+}
+
+.subtitle {
+    color: #793d38;
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.divider {
+    color: #b34c5c;
+    font-size: 25px;
+    margin: 20px;
+}
+
+.message {
+    line-height: 1.9;
+    font-size: 18px;
+    padding: 10px;
+}
+
+.message strong {
+    color: #a12d45;
+}
+
+.chocolate {
+    margin: 30px auto;
+    max-width: 430px;
+    padding: 20px;
+    background: linear-gradient(135deg, #702b26, #351311);
+    color: #ffe6d0;
+    border: 4px solid #d8a15d;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px #54202055;
+}
+
+.chocolate h2 {
+    color: #f5c68e;
+    margin-bottom: 10px;
+}
+
+.kitkat {
+    display: inline-block;
+    background: #c82929;
+    color: white;
+    padding: 10px 24px;
+    border-radius: 9px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+    margin: 12px;
+    box-shadow: inset 0 0 0 3px #f4a4a4;
+}
+
+button {
+    background: linear-gradient(135deg, #c43e5d, #8e203d);
+    color: white;
+    border: none;
+    border-radius: 40px;
+    padding: 15px 32px;
+    font-size: 17px;
+    cursor: pointer;
+    margin-top: 25px;
+    box-shadow: 0 5px 15px #8e203d55;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.07);
+    background: #702139;
+}
+
+#surprise {
+    display: none;
+    margin-top: 25px;
+    padding: 20px;
+    background: #ffe1e8;
+    border-radius: 15px;
+    line-height: 1.9;
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.footer {
+    margin-top: 35px;
+    font-size: 15px;
+    color: #843a45;
+}
+
+.heart {
+    display: inline-block;
+    animation: heartbeat 1.2s infinite;
+}
+
+@keyframes heartbeat {
+    50% { transform: scale(1.35); }
+}
+
+@media(max-width: 500px) {
+    .container {
+        margin: 25px auto;
+        padding: 30px 15px;
+    }
+    .message { font-size: 16px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="background" id="background"></div>
+
+<div class="container">
+
+    <div class="tulip">🌷🌷🌷</div>
+
+    <h1>I'm Sorry, MALKIN ❤️</h1>
+
+    <p class="subtitle">
+        A little message from my heart...
+    </p>
+
+    <div class="divider">♡ ───── ♡</div>
+
+    <div class="message">
+
+        I know that I have hurt you, and honestly,
+        that was never my intention.
+
+        <br><br>
+
+        <strong>
+        I never wanted to make you feel sad,
+        disappointed, or hurt.
+        </strong>
+
+        <br><br>
+
+        Sometimes we make mistakes without realizing
+        how deeply they can affect someone we care about.
+
+        Unfortunately, I did something that hurt you,
+        and I am truly sorry for that.
+
+        <br><br>
+
+        Please believe me when I say that
+        <strong>hurting you was never what I wanted.</strong>
+
+        I cannot change what happened,
+        but I can accept my mistake and try
+        to become better.
+
+        <br><br>
+
+        You deserve happiness, respect,
+        care and beautiful moments.
+        I am sorry that my actions made you feel otherwise.
+
+    </div>
+
+    <div class="divider">🌷 ♡ 🌷</div>
+
+    <div class="chocolate">
+
+        <h2>A Little KitKat For You 🍫</h2>
+
+        <div class="kitkat">KITKAT</div>
+
+        <p>
+            Life is sweeter with you.
+            I wish I could give you a chocolate
+            and make your bad mood disappear.
+        </p>
+
+    </div>
+
+    <h2 style="color:#a1324b;">
+        One More Thing... ❤️
+    </h2>
+
+    <p class="message">
+        I am not asking you to forget everything instantly.
+        I just hope you can understand that
+        my intention was never to hurt you.
+    </p>
+
+    <button onclick="showSurprise()">
+        Open My Heart 💌
+    </button>
+
+    <div id="surprise">
+
+        <h2>Dear MALKIN 🌷</h2>
+
+        <p>
+            If I could turn back time,
+            I would choose my words and actions more carefully.
+
+            <br><br>
+
+            I am genuinely sorry for hurting you.
+
+            <br><br>
+
+            No chocolate can replace a smile,
+            and no flower can express everything
+            I want to say.
+
+            <br><br>
+
+            But these tulips and this little chocolate
+            carry one simple message:
+
+            <br><br>
+
+            <strong>PLEASE FORGIVE ME IF AND WHEN YOU ARE READY. ❤️</strong>
+
+            <br><br>
+
+            Sending you a thousand tulips
+            and unlimited KitKats! 🌷🍫
+
+        </p>
+
+        <div style="font-size:35px;">❤️🌷🍫❤️</div>
+
+    </div>
+
+    <div class="footer">
+        Made with love and a genuinely sorry heart.
+        <br>
+        <span class="heart">❤️</span> Always wishing you happiness.
+    </div>
+
+</div>
+
+<script>
+
+// Floating tulips and hearts
+const background = document.getElementById("background");
+
+const flowers = ["🌷", "🌸", "❤️", "💗", "🌷", "🍫"];
+
+function createFlower() {
+    const flower = document.createElement("div");
+
+    flower.className = "flower";
+    flower.innerHTML = flowers[
+        Math.floor(Math.random() * flowers.length)
+    ];
+
+    flower.style.left = Math.random() * 100 + "vw";
+    flower.style.fontSize = (20 + Math.random() * 25) + "px";
+    flower.style.animationDuration = (6 + Math.random() * 8) + "s";
+
+    background.appendChild(flower);
+
+    setTimeout(() => flower.remove(), 15000);
+}
+
+setInterval(createFlower, 500);
+
+// Surprise message
+function showSurprise() {
+    const surprise = document.getElementById("surprise");
+
+    surprise.style.display = "block";
+
+    surprise.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+}
+
+</script>
+
+</body>
+</html>
